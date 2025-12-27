@@ -1,0 +1,60 @@
+@import '../../styles/variables.scss';
+@import '../../styles/mixins.scss';
+
+
+.card{
+    background-color: $color-white;
+    border-radius: $border-radius;
+    padding: $spacing;
+    margin: $spacing;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    @include transition(box-shadow);
+
+
+
+    &:hover{
+        transform: translateY(-5px);
+    }
+}
+
+image{
+    max-width: 100%;
+    height: auto;
+    border-radius: $border-radius;
+    margin-bottom: $spacing;
+}
+
+.title{
+    font-size: $font-size;
+    font-weight: 600;
+    margin-bottom: $spacing;
+}
+
+.description{
+    font-size: $font-size;
+    margin-bottom: $spacing;
+}
+
+.price{
+    font-size: $font-size;
+    font-weight: 600;
+    margin-bottom: $spacing;
+}
+
+.button{
+    background-color: $color-primary;
+    color: $color-white;
+    border: none;
+    border-radius: $border-radius;
+    padding: $spacing;
+    font-size: $font-size;
+    font-weight: 600;
+    cursor: pointer;
+    @include transition(background-color);   
+
+    &:hover{
+        background-color: beige;
+    }
+}
